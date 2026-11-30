@@ -40,7 +40,7 @@ My name is **Aman Maddheshiya** — B.Tech AI & ML @ SRM University, Andhra Prad
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="20"> Currently Building & Learning
 <!-- RECENT_REPOS:START -->
-- 📦 **[NanoZip](https://github.com/AP24110011314/NanoZip)** — Repository (Code)
+- 📦 **[NanoZip](https://github.com/AP24110011314/NanoZip)** — Small files. Zero loss. A lossless file (C++)
 - 👥 **[CodeTogether](https://github.com/AP24110011314/CodeTogether)** — Real-time collaborative code editor (Monaco, Yjs/CRDT)
 - 🪙 **[VaultCore](https://github.com/AP24110011314/VaultCore)** — Ledger wallet service (Java 21, Spring Boot, PostgreSQL, Docker)
 - 🔨 **[Nilami](https://github.com/AP24110011314/Nilami)** — Real-time auction & bidding platform (TypeScript)
