@@ -40,11 +40,11 @@ My name is **Aman Maddheshiya** — B.Tech AI & ML @ SRM University, Andhra Prad
 
 ### <img src="https://fonts.gstatic.com/s/e/notoemoji/latest/26a1/512.gif" width="20"> Currently Building & Learning
 <!-- RECENT_REPOS:START -->
+- 📦 **[Profile](https://github.com/AP24110011314/Profile)** — Welcome to the source code of my (HTML)
+- 📦 **[Java-Practice](https://github.com/AP24110011314/Java-Practice)** — Repository (Java)
 - 📦 **[NanoZip](https://github.com/AP24110011314/NanoZip)** — Small files. Zero loss. A lossless file (C++)
 - 👥 **[CodeTogether](https://github.com/AP24110011314/CodeTogether)** — Real-time collaborative code editor (Monaco, Yjs/CRDT)
 - 🪙 **[VaultCore](https://github.com/AP24110011314/VaultCore)** — Ledger wallet service (Java 21, Spring Boot, PostgreSQL, Docker)
-- 🔨 **[Nilami](https://github.com/AP24110011314/Nilami)** — Real-time auction & bidding platform (TypeScript)
-- 📦 **[vaani-realtime-chat](https://github.com/AP24110011314/vaani-realtime-chat)** — A real-time web chat platform crafted with (Java)
 <!-- RECENT_REPOS:END -->
 
 <details>
